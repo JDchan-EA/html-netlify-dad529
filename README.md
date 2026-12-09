@@ -1,4 +1,4 @@
-# Solar Awesome 365 – Usage prototype
+# Solar Awesome 365 – Interactive prototype
 
 A self-contained, single-file HTML prototype (v2.6.3) of the Solar Awesome 365 "Usage" screens, hosted as a static site on Netlify.
 
