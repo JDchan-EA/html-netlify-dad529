@@ -8,7 +8,11 @@
 html,body{margin:0;height:100%;background:#f5f5f5}
 :root{--prototype-banner-height:64px}
 .prototype-banner{position:fixed;inset:0 0 auto;z-index:3;height:var(--prototype-banner-height);box-sizing:border-box;display:grid;place-items:center;padding-inline:12px;background:#000;color:#fff;text-align:center;font:14px/1.25 system-ui,sans-serif}
-iframe{position:fixed;top:var(--prototype-banner-height);left:0;width:100%;height:calc(100% - var(--prototype-banner-height));border:0;background:#f5f5f5}
+#frameA,#frameB{position:fixed;top:var(--prototype-banner-height);left:0;width:100%;height:calc(100% - var(--prototype-banner-height));border:0;background:#f5f5f5}
+/* Netlify controls the badge frame size and click region. Move only its anchor. */
+#nl-badge-frame{top:0!important;right:auto!important;bottom:auto!important;left:0!important}
+@media (max-width:1023px){body:has(#nl-badge-frame) .prototype-banner{padding-left:192px}}
+@media (max-width:480px){body:has(#nl-badge-frame) .prototype-banner{font-size:11px}}
 </style>
 </head>
 <body>
