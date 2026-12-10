@@ -1,6 +1,6 @@
 # Solar Awesome 365 – Interactive prototype
 
-A self-contained, single-file HTML prototype (v2.6.3) of the Solar Awesome 365 screens.
+A self-contained, single-file HTML prototype of the Solar Awesome 365 screens.
 
 ## Structure
 - `public/index.html` – the prototype (all pages, styles and scripts are inlined; fonts load from Google Fonts).
